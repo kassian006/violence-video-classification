@@ -1,0 +1,10 @@
+{
+  "id2label": {
+    "0": "NonViolence",
+    "1": "Violence"
+  },
+  "label2id": {
+    "NonViolence": 0,
+    "Violence": 1
+  }
+}
